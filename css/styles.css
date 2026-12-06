@@ -588,6 +588,8 @@ section { padding: 7rem 0; position: relative; }
 
 /* 5 productos en 3 columnas: la última fila (2 tarjetas) queda centrada */
 .product-card:nth-child(4):nth-last-child(2) { grid-column: 2 / 4; }
+/* 4 productos en 3 columnas: la tarjeta suelta de la última fila queda centrada */
+.product-card:nth-child(4):last-child { grid-column: 3 / 5; }
 
 .product-img {
     aspect-ratio: 1 / 1;
@@ -627,7 +629,7 @@ section { padding: 7rem 0; position: relative; }
     padding: 0.25rem 0.7rem;
     transform: rotate(6deg);
 }
-.product-card:nth-child(4) .product-badge { background: var(--orange); }
+.product-badge--oferta { background: var(--orange); }
 
 .product-info {
     padding: 1.3rem 1.4rem 1.5rem;
@@ -1051,7 +1053,8 @@ a:focus-visible, button:focus-visible {
     .hero-seal { width: min(70vw, 300px); }
     .products-grid { grid-template-columns: repeat(2, 1fr); }
     .product-card,
-    .product-card:nth-child(4):nth-last-child(2) { grid-column: auto; }
+    .product-card:nth-child(4):nth-last-child(2),
+    .product-card:nth-child(4):last-child { grid-column: auto; }
     .services-grid { grid-template-columns: 1fr; }
     .service-item:nth-child(odd) { border-right: none; }
     .service-item:nth-last-child(2) { border-bottom: 2px dashed rgba(246,231,200,0.25); }
